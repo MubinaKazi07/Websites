@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap cdn css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- bootstrap js cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid px-3 px-lg">
+
+
+            <a class="navbar-brand" href="#" style="font-family:'Pacifico',cursive;
+          color:#f4a825;
+          font-size:30px;">
+                <i class="fa-solid fa-mug-hot"></i>
+                Crave Corner
+
+            </a>
+
+
+            </a>
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarmenu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item ms-3">
+                        <a href="#" class="btn btn-outline-warning rounded-pill">
+                            <i class="fa-solid fa-cart-shopping"></i> Cart
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner">
+
+            <!-- Pizza Slide -->
+            <section id="home">
+                <div class="carousel-item active">
+
+
+                    <section class="container-fluid px-5 text-white d-flex align-items-center" style="height:90vh;
+                background-image:url('https://images.unsplash.com/photo-1513104890138-7c749659a591');
+                background-size:cover;
+                background-position:center;
+                background-color:rgba(0,0,0,0.3);
+                background-blend-mode:darken;">
+
+
+                        <div class="container-fluid">
+
+                            <h5 style="color:#ffcc00; letter-spacing:2px;">
+                                WELCOME TO CRAVE CORNER
+                            </h5>
+
+                            <h2 class="hero-title fw-bold">
+                                Wood Fired Pizzas<br>
+                                Made With Love
+                            </h2>
+
+                            <p class="mt-3">
+                                Fresh ingredients, authentic taste and unforgettable experience.
+                            </p>
+
+                            <a href="#" class="btn btn-warning me-2">
+                                Explore Menu
+                            </a>
+
+                            <a href="#" class="btn btn-outline-warning rounded-pill">
+                                Join Now
+                            </a>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+                <!-- Burger Slide -->
+                <div class="carousel-item">
+
+                    <section class="container-fluid text-white d-flex align-items-center" style="height:90vh;
+                background-image:url('https://cdn.pixabay.com/photo/2022/08/31/10/17/burger-7422970_1280.jpg');
+                background-size:cover;
+                background-position:center;
+                background-color:rgba(0,0,0,0.3);
+                background-blend-mode:darken;">
+
+                        <div class="container">
+
+                            <h5 style="color:#ffcc00; letter-spacing:2px;">
+                                WELCOME TO CRAVE CORNER
+                            </h5>
+
+                            <h2 class="hero-title fw-bold">
+                                Juicy Burgers
+                                <br>
+                                Made With Love
+                            </h2>
+
+                            <p class="mt-3">
+                                Start your day with the freshest ingredients and our signature sauces.
+                            </p>
+
+                            <a href="#" class="btn btn-warning me-2">
+                                Explore Menu
+                            </a>
+
+                            <a href="#" class="btn btn-outline-warning rounded-pill">
+                                Join Now
+                            </a>
+
+                        </div>
+
+                    </section>
+
+                </div>
+                <!-- Coffee Slide -->
+                <div class="carousel-item">
+
+                    <section class="container-fluid text-white d-flex align-items-center" style="height:90vh;
+        background-image:url('https://thumbs.dreamstime.com/b/iced-coffee-creamy-flavorful-blends-chilled-coffee-refreshing-beverage-option-enjoyed-cold-hot-weather-iced-coffee-creamy-319470463.jpg');
+        background-size:cover;
+        background-position:center;
+        background-color:rgba(0,0,0,0.5);
+        background-blend-mode:darken;">
+
+                        <div class="container-fluid">
+
+                            <h5 style="color:#ffcc00; letter-spacing:2px;">
+                                WELCOME TO CRAVE CORNER
+                            </h5>
+
+                            <h2 class="hero-title fw-bold">
+                                Chilled Coffees<br>
+                                Brewed With Passion
+                            </h2>
+
+                            <p class="mt-3">
+                                Enjoy rich aromas,smooth,cold and creamy, freshly roasted beans, and handcrafted coffee
+                                made
+                                just for you.
+                            </p>
+
+                            <a href="#" class="btn btn-warning me-2">
+                                Explore Menu
+                            </a>
+
+                            <a href="#" class="btn btn-outline-warning rounded-pill">
+                                Join Now
+                            </a>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+            data-bs-slide="prev">
+
+            <span class="carousel-control-prev-icon"></span>
+
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+            data-bs-slide="next">
+
+            <span class="carousel-control-next-icon"></span>
+
+        </button>
+
+    </div>
+
+
+    <!-- About us page -->
+    <section id="about">
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+        <style>
+            .about-section {
+                background: #f8f9fa;
+                padding: 50px 0;
+            }
+
+            .about-img {
+                position: relative;
+                overflow: hidden;
+                border-radius: 15px;
+            }
+
+            .about-img img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                transition: 0.5s ease;
+            }
+
+            .about-img:hover img {
+                transform: scale(1.1);
+            }
+
+            .overlay {
+                position: absolute;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.35);
+            }
+
+            .about-card {
+                background: rgba(255, 255, 255, 0.85);
+                backdrop-filter: blur(10px);
+                border-radius: 15px;
+                padding: 30px;
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+                transition: 0.3s;
+            }
+
+            .about-card:hover {
+                transform: translateY(-5px);
+            }
+
+            .stars {
+                color: gold;
+                font-size: 18px;
+            }
+
+            .menu-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+                max-width: 1200px;
+                margin: auto;
+            }
+
+            @media(max-width:768px) {
+                .menu-grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+
+            .hero-title {
+                font-size: 4rem;
+            }
+
+            .about-img img {
+                width: 100%;
+                height: auto;
+                display: block;
+            }
+
+            body {
+                overflow-x: hidden;
+            }
+
+            img {
+                max-width: 100%;
+            }
+
+            @media(max-width:768px) {
+                .about-section {
+                    padding: 30px 15px;
+                }
+
+                .about-section h1 {
+                    font-size: 1.8rem;
+                }
+
+                .about-section p {
+                    font-size: 14px;
+                }
+            }
+
+            @media(max-width:768px) {
+                #menu-section {
+                    padding: 20px !important;
+                }
+
+            }
+
+            @media(max-width:768px) {
+                .navbar-brand {
+                    font-size: 22px !important;
+                }
+            }
+
+            .menu-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 20px;
+                max-width: 1200px;
+                margin: auto;
+            }
+
+            .card-img-top {
+                width: 100%;
+                height: 200px;
+                object-fit: cover;
+                border-radius: 10px;
+            }
+
+            @media(max-width:768px) {
+                .menu-grid {
+                    grid-template-columns: 1fr;
+                }
+            }
+
+            @media(max-width:768px) {
+
+                .about-section .row {
+                    flex-direction: column;
+                }
+
+                .about-section .col-md-5,
+                .about-section .col-md-7 {
+                    width: 100%;
+                }
+
+                .about-section img {
+                    margin-bottom: 20px;
+                }
+            }
+        </style>
+
+        <section class="about-section" style="background:#000;color:rgb(0, 0, 0);">
+            <div class="container-fluid px-5">
+                <div class="row align-items-center gx-9">
+
+                    <!-- LEFT IMAGE -->
+                    <div class="row align-items-center g-2">
+                        <div class="col-md-5">
+                            <div class="about-img-fluid
+                    style=" max-width:800px;height:900px;object-fit:contain;">
+                                <img src="https://tse4.mm.bing.net/th/id/OIP.Eek4INdU8mkNW9bo3MzEgwHaHa?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3"
+                                    alt="Burger">
+                                <div class="overlay"></div>
+                            </div>
+                        </div>
+
+                        <!-- RIGHT CONTENT -->
+                        <div style="flex:1; background:rgba(237, 234, 234, 0.871); padding:20px; border-radius:10px;">
+
+                            <h1 style="font-size:30px; margin-bottom:10px; color:#ef9c0d">About Us</h1>
+
+                            <p>
+                            <h1>Where every bite tells a story.</h1>
+                            Born out of a love for honest food and great company, Crave Corner Cafe is your
+                            neighbourhood
+                            spot for wood-fired pizzas, juicy burgers, crispy sandwiches and our famously chilled cold
+                            coffees. We use fresh, locally-sourced ingredients and old-school recipes with a modern
+                            twist.
+                            Whether you’re catching up with friends, working late, or just here for the brownie sundae –
+                            there’s always a seat for you at Crave Corner.
+                            </p>
+
+                            <div class="mb-3">
+                                <div class="stars">★★★★★</div>
+                                <small>5.0 Customer Rating</small>
+                            </div>
+
+                            <ul class="list-unstyled">
+                                <li>✔ 15+ Menu Varieties</li>
+                                <li>✔ Fresh Ingredients Daily</li>
+                                <li>✔ 1000+ Happy Customers</li>
+                                <li>✔ Fast & Hygienic Service</li>
+                            </ul>
+
+                            <button class="btn btn-warning mt-2">Explore Menu</button>
+
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+
+
+        <!-- varities -->
+
+        <section id="menu" style="background:#000; color:white; padding:50px;">
+
+            <h4 style="text-align:center; margin-bottom:30px; color:#ef9c0d">OUR MENU CARD</h4>
+            <h1 style="text-align:center">Pick your favourite</h1><br>
+            <h5 style="text-align:center">From sizzling pizzas to icy cold coffees-handcrafted with the freshest
+                ingredients
+                and a whole lot of love.</h5>
+
+            <br><br>
+            <div class="menu-grid">
+
+                <!-- PIZZA -->
+
+
+                <div style="background:#222; padding:15px; border-radius:20px;">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.2QjfpZ0o2W9s5tYzbpGQegHaHa?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        class="card-img-top">
+                    <h4>Margherita Pizza</h4>
+                    <br>
+                    <p>Classic delight with 100% real mozrella cheese on a crispy crust</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>199</p>
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+                <div style="background:#222; padding:15px; border-radius:20px;">
+                    <img src="https://media.istockphoto.com/id/521403691/photo/hot-homemade-pepperoni-pizza.jpg?s=612x612&w=0&k=20&c=PaISuuHcJWTEVoDKNnxaHy7L2BTUkyYZ06hYgzXmTbo="
+                        class="card-img-top">
+                    <h4>Pepperonl Blaze</h4>
+                    <br>
+                    <p>Loded with spicy pepperoni,jalapenos and melted cheese.</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>299</p>
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+                <div style="background:#222; padding:15px; border-radius:10px;">
+                    <img src="https://static.vecteezy.com/system/resources/previews/048/638/113/non_2x/rustic-style-pizza-with-mixed-toppings-on-white-farmhouse-table-deep-brown-background-background-free-photo.jpg"
+                        class="card-img-top">
+                    <h4>Farmhouse Special</h4>
+                    <br>
+                    <p>Onoin, capsicum,tomato,mushroom topped over rich tomato sauce.</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>349</p>
+
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+                <!-- BURGER -->
+                <div style="background:#222; padding:15px; border-radius:10px;">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" class="card-img-top">
+                    <h3> Chicken Burger</h3>
+                    <br>
+                    <p>Juicy, buttermilk-fried chicken breast topped with crunchy coleslaw, pickles, and a drizzle of
+                        spicy
+                        mayo on a toasted bun.</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>179</p>
+
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+                <div style="background:#222; padding:15px; border-radius:10px;">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.b51G5Rb5gNDoCifKvJGBwAHaE7?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        class="card-img-top">
+                    <h3>Bacon Double Cheeseburger</h3>
+                    <br>
+                    <p>Two flame-grilled beef patties layered with double cheddar, crispy smoked bacon, pickles, and our
+                        signature house sauce.</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>299</p>
+
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+                <div style="background:#222; padding:15px; border-radius:10px;">
+                    <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086" class="card-img-top">
+                    <h3>Cheese Burger</h3>
+                    <br>
+                    <p>Juicy grilled patty with melted cheddar cheese, crisp lettuce, fresh tomato, and tangy mayo.</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>199</p>
+
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+
+
+                <!-- COLD COFFEE -->
+
+
+                <div style="background:#222; padding:15px; border-radius:10px;">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735" class="card-img-top">
+                    <h3> Classic Cold Coffee</h3>
+                    <br>
+                    <p>Rich and creamy blended espresso, chilled to perfection with fresh milk and a hint of sweetness.
+                    </p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>149</p>
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+                <div style="background:#222; padding:15px; border-radius:10px;">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.fNwOICSWwQojLqoGXl6iLgHaE8?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        class="card-img-top">
+
+                    <h3>Hazelnut Cold Coffee</h3>
+                    <br>
+                    <p>Smooth espresso blended with fresh milk and a premium roasted hazelnut syrup for a nutty,
+                        aromatic finish.</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>199</p>
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+                <div style="background:#222; padding:15px; border-radius:10px;">
+                    <img src="https://th.bing.com/th/id/R.6b0cc3ad9bbc55f64db79532f31e41e5?rik=8f43%2fAGbI%2fk9cA&riu=http%3a%2f%2fwww.rachnas-kitchen.com%2fwp-content%2fuploads%2f2017%2f07%2fcold-coffee-2.jpg&ehk=okLQRrrm12mxKJuLWjjHmC8mxlfSDylAqskMXomlLSM%3d&risl=&pid=ImgRaw&r=0"
+                        class="card-img-top">
+                    <h3>Ice Cream Coffee</h3>
+                    <br>
+                    <p>Our signature chilled coffee topped with a generous scoop of velvety vanilla ice cream and a
+                        chocolate drizzle.</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>149</p>
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+
+                <!-- extra one -->
+
+                <div style="background:#222; padding:15px; border-radius:10px;">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.STZy3MqvbS2WskWJCyEDQAHaLH?cb=thfvnextfalcon2&w=832&h=1248&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        class="card-img-top">
+                    <h3>Creamy Alfredo Pasta</h3>
+                    <br>
+                    <p>Classic Alfredo Pasta
+                        Tender pasta tossed in a rich, velvety parmesan cream sauce with a touch of garlic and fresh
+                        herbs.</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>200</p>
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+                <div style="background:#222; padding:15px; border-radius:10px;">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.6mdMhrcAJmRqAzO9smD8EQHaHa?cb=thfvnextfalcon2&rs=1&pid=ImgDetMain&o=7&rm=3"
+                        class="card-img-top">
+
+                    <h3>Choco Lava Cake</h3>
+                    <br>
+                    <p>A decadent, warm chocolate cake with a delightfully rich, molten chocolate center that flows with
+                        every bite.</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>169</p>
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+
+                <div style="background:#222; padding:15px; border-radius:10px;">
+                    <img src="https://thefamilycooking.com/wp-content/uploads/2025/03/5Chocolate-Chip-Brownie-Sundae.png"
+                        class="card-img-top">
+                    <h3>Brownie Sundae</h3>
+                    <br>
+                    <p>Sizzling Brownie Sundae
+                        A warm, fudgy chocolate brownie topped with a scoop of velvety vanilla ice cream and a generous
+                        drizzle of hot chocolate fudge.</p>
+                    <p style="color: rgb(243, 190, 3)" ;><i class="fa-solid fa-indian-rupee-sign"
+                            style="color: rgb(243, 190, 3);"></i>199</p>
+                    <a href="#" class="btn btn-outline-warning rounded-pill">
+                        Add to Cart
+                    </a>
+                </div>
+        </section>
+        <section class="contact-section py-5">
+
+
+
+
+            <section id="contact">
+
+                <!-- Heading -->
+
+                <body style="margin:0;padding:0;background:#000" class="m-0 p-0">
+                    <div style="background-color: #000;">
+                        <div class="container text-center mb-5">
+                            <h3 style="color:#ef9c0d; font-weight:600;">GET IN TOUCH</h3>
+
+                            <h1>
+                                <span style="color:white;">
+                                    Visit us or</span>
+                                <span style="color:#ef9c0d;">say hello</span>
+                            </h1>
+                        </div>
+
+                        <!-- Contact Section -->
+                        <div class="container-fluid px-5">
+                            <div class="row">
+
+                                <!--  Cafe Info -->
+                                <div class="col-lg-6 bg-dark text-white p-5
+            d-flex flex-column">
+                                    <h1 class="mb-4" style="text-align:center;">Cafe Info</h1>
+
+                                    <div class="d-flex mb-3">
+                                        <i class="fa-solid fa-location-dot me-3 text-warning"></i>
+                                        <div>
+                                            221B Baker Street, Connaught Place,<br>
+                                            New Delhi
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex mb-3">
+                                        <i class="fa-solid fa-phone me-3 text-warning"></i>
+                                        <div>+91 98100 12345</div>
+                                    </div>
+
+                                    <div class="d-flex mb-3">
+                                        <i class="fa-solid fa-envelope me-3 text-warning"></i>
+                                        <div>hello@cravecorner.cafe</div>
+                                    </div>
+
+                                    <div class="d-flex">
+                                        <i class="fa-solid fa-clock me-3 text-warning"></i>
+                                        <div>Open Daily · 9:00 AM – 11:00 PM</div>
+                                    </div>
+
+                                </div>
+
+                                <!-- Form -->
+                                <div class="col-lg-6 bg-light p-5">
+
+                                    <h4 class="mb-4">Send Us A Message</h4>
+
+                                    <form>
+
+                                        <div class="mb-3">
+                                            <label class="form-label">Name</label>
+                                            <input type="text" class="form-control" placeholder="Enter your name">
+                                        </div>
+
+                                        <div class="mb-3">
+                                            <label class="form-label">Email</label>
+                                            <input type="email" class="form-control" placeholder="Enter your email">
+                                        </div>
+
+                                        <div class="mb-3">
+                                            <label class="form-label">Message</label>
+                                            <textarea class="form-control" rows="5"
+                                                placeholder="Write your message"></textarea>
+                                        </div>
+
+
+                                        <button type="submit"
+                                            style="background:#ef9c0d; color:white; border:none; padding:10px 25px; border-radius:30px;">
+                                            Send Message
+                                        </button>
+
+                                    </form>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </body>
+            </section>
+
+
+
+            <!-- footer -->
+
+            <footer style="background:#000; color:white; padding:60px 0 20px 0;">
+
+                <div class="container-fluid px-5">
+                    <div class="row">
+
+                        <!-- Column 1 -->
+                        <div class="col-lg-4 col-md-6 mb-4">
+                            <h4 style="color:#ef9c0d;">☕ Crave Corner</h4>
+
+                            <p style="color:#bdbdbd;">
+                                A cozy neighbourhood cafe serving
+                                wood-fired pizzas, signature burgers,
+                                crispy sandwiches and chilled coffees
+                                — made fresh, daily.
+                            </p>
+
+                            <i class="fa-brands fa-facebook-f me-3"></i>
+                            <i class="fa-brands fa-instagram me-3"></i>
+                            <i class="fa-brands fa-x-twitter me-3"></i>
+                            <i class="fa-brands fa-youtube"></i>
+                        </div>
+
+                        <!-- Column 2 -->
+                        <div class="col-lg-2 col-md-6 mb-4">
+                            <h6 style="letter-spacing:2px;">EXPLORE</h6>
+
+                            <ul class="list-unstyled mt-3">
+                                <li><a href="#" class="text-decoration-none text-secondary">Home</a></li>
+                                <li><a href="#" class="text-decoration-none text-secondary">About</a></li>
+                                <li><a href="#" class="text-decoration-none text-secondary">Menu</a></li>
+                                <li><a href="#" class="text-decoration-none text-secondary">Contact</a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 3 -->
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <h6 style="letter-spacing:2px;">MENU</h6>
+
+                            <ul class="list-unstyled mt-3">
+                                <li>Pizza</li>
+                                <li>Burgers</li>
+                                <li>Sandwiches</li>
+                                <li>Cold Coffee</li>
+                                <li>Pasta & Desserts</li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 4 -->
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <h6 style="letter-spacing:2px;">VISIT US</h6>
+
+                            <p class="mt-3">
+                                <i class="fa-solid fa-location-dot text-warning"></i>
+                                221B Baker Street, New Delhi
+                            </p>
+
+                            <p>
+                                <i class="fa-solid fa-phone text-warning"></i>
+                                +91 98100 12345
+                            </p>
+
+                            <p>
+                                <i class="fa-solid fa-clock text-warning"></i>
+                                9 AM – 11 PM
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <hr style="border-color:#333;">
+
+                    <div class="text-center text-secondary">
+                        © 2026 Crave Corner Cafe. All Rights Reserved.
+                    </div>
+
+                </div>
+
+            </footer>
